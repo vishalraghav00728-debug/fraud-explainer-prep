@@ -1,0 +1,1 @@
+Location Rule: Transactions originating from a country different from the cardholder's registered billing country, especially when combined with no prior transaction history in that country, are flagged as medium-to-high risk depending on transaction amount.

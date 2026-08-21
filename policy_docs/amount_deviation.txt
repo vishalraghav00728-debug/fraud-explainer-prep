@@ -1,0 +1,1 @@
+Amount Rule: A transaction exceeding 10 times the account's 90-day average transaction amount is flagged as high risk, particularly when it also occurs outside the account holder's typical active hours (e.g., between midnight and 5am local time).

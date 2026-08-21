@@ -1,0 +1,1 @@
+Velocity Rule: A single account executing more than 5 transactions within a 60-minute window is flagged as high risk. This pattern often indicates card testing or automated fraud attempts.
