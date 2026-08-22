@@ -1,6 +1,6 @@
 from google import genai
 
-client = genai.Client()  # reads GOOGLE_API_KEY automatically
+client = genai.Client() 
 
 response = client.models.generate_content(
     model="gemini-3.6-flash",
